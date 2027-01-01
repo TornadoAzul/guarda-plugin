@@ -1,0 +1,24 @@
+{
+  "name": "guarda",
+  "displayName": "Guarda",
+  "version": "0.6.0",
+  "description": "Keeps your brand in one place and gives it to your assistant: logo, colours, type, pieces and drawings.",
+  "author": {
+    "name": "Emmanuel Alicea",
+    "url": "https://ealicea.com"
+  },
+  "homepage": "https://guarda.cc/en/",
+  "license": "MIT",
+  "keywords": [
+    "brand",
+    "design system",
+    "logo",
+    "colours",
+    "typography"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://guarda.cc/en/docs/",
+  "supportUrl": "https://guarda.cc/en/docs/",
+  "privacyPolicyUrl": "https://guarda.cc/en/privacy/",
+  "termsOfServiceUrl": "https://guarda.cc/en/terms/"
+}

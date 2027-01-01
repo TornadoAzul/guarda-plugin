@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "guarda": {
+      "type": "http",
+      "url": "https://mcp.guarda.cc/mcp"
+    }
+  }
+}
