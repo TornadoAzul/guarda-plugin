@@ -27,6 +27,6 @@ Change Tramo for the name of your own brand.
 
 The first time, Claude opens guarda.cc so that you sign in and say yes. After that, Claude calls Guarda's server with what each tool needs: the name of the brand, the words for a design, or the code you want checked. It sends nothing to anybody else. You can take the permission back at any time in Guarda, under Account, Agents.
 
-[Privacy](https://guarda.cc/en/privacy/) · [Terms](https://guarda.cc/en/terms/) · [Help](https://guarda.cc/en/docs/) · emma@ealicea.com
+[Privacy](https://guarda.cc/privacy/) · [Terms](https://guarda.cc/terms/) · [Help](https://guarda.cc/docs/) · emma@ealicea.com
 
 The MIT license is for the text in this plugin. The name Guarda and its logo aren't included in it.
