@@ -7,7 +7,7 @@
     "name": "Emmanuel Alicea",
     "url": "https://ealicea.com"
   },
-  "homepage": "https://guarda.cc/en/",
+  "homepage": "https://guarda.cc/",
   "license": "MIT",
   "keywords": [
     "brand",
@@ -16,8 +16,8 @@
     "colours",
     "typography"
   ],
-  "documentationUrl": "https://guarda.cc/en/docs/",
-  "supportUrl": "https://guarda.cc/en/docs/",
-  "privacyPolicyUrl": "https://guarda.cc/en/privacy/",
-  "termsOfServiceUrl": "https://guarda.cc/en/terms/"
+  "documentationUrl": "https://guarda.cc/docs/",
+  "supportUrl": "https://guarda.cc/support/",
+  "privacyPolicyUrl": "https://guarda.cc/privacy/",
+  "termsOfServiceUrl": "https://guarda.cc/terms/"
 }
