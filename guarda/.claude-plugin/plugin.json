@@ -1,6 +1,6 @@
 {
   "name": "guarda-brand",
-  "displayName": "Guarda",
+  "displayName": "Guarda Brand",
   "version": "0.6.0",
   "description": "Keeps your brand in one place and gives it to your assistant: logo, colours, type, pieces and drawings.",
   "author": {
@@ -16,7 +16,6 @@
     "colours",
     "typography"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://guarda.cc/en/docs/",
   "supportUrl": "https://guarda.cc/en/docs/",
   "privacyPolicyUrl": "https://guarda.cc/en/privacy/",
