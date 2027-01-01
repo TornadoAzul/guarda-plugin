@@ -4,9 +4,9 @@ Guarda keeps a brand whole: logo, colours by day and by night, typefaces, sizes,
 
 Connect it and your assistant works with your real brand, not one it imagines. Ask for a page, a screen or an email and it uses your pieces. Ask for a post, a slide or a business card and it comes back drawn, as PNG, SVG or PDF. Ask whether something follows the brand and it tells you line by line what doesn't.
 
-It only reads. It can't change your brands, see your password or publish anything. The designs are drawn from the brand's own templates, colours and logo: no AI image generation is involved.
+Ask it to make a brand, or to improve one of yours: a colour, the type, a rule, the corners. You choose whether it may when you connect, and how the brand was is always kept. It can't delete your brands, see your password or publish anything. The designs are drawn from the brand's own templates, colours and logo: no AI image generation is involved.
 
-You need a free Guarda ID and at least one brand, which you make at guarda.cc.
+You need a free account at guarda.cc.
 
 ## What's inside
 
