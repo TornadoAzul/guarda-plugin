@@ -16,7 +16,7 @@
     "colours",
     "typography"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://guarda.cc/en/docs/",
   "supportUrl": "https://guarda.cc/en/docs/",
   "privacyPolicyUrl": "https://guarda.cc/en/privacy/",
