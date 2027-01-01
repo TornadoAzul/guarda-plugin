@@ -6,7 +6,7 @@ Connect it and your assistant works with your real brand, not one it imagines. A
 
 It only reads. It can't change your brands, see your password or publish anything. The designs are drawn from the brand's own templates, colours and logo: no AI image generation is involved.
 
-You need a free Guarda ID and at least one brand, which you make at guarda.cc.
+You need a free account and at least one brand, which you make at guarda.cc.
 
 ## What's inside
 
